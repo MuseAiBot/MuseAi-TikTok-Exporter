@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use MuseAi TikTok Exporter, please cite it as below."
+title: "MuseAi TikTok Exporter"
+authors:
+  - name: "MuseAiBot"
+  - name: "Git-FED"
+version: "0.1.0"
+date-released: "2026-12-15"
+url: "https://github.com/MuseAiBot/MuseAi-TikTok-Exporter"
+license: "MIT"
